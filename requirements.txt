@@ -1,0 +1,10 @@
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+scipy
+scikit-learn
+xgboost
+tensorflow
+shap
